@@ -102,6 +102,7 @@ p { margin: 0 0 1em; }
 .sms .meta { font-size: 0.85rem; color: #4c6157; margin: 0; }
 
 .section { padding: 5.5rem 0; }
+#pricing { border-top: 1px solid #c9d3cb; }
 .section-tight { padding: 4rem 0; }
 .section-head { margin-bottom: 2.75rem; }
 .section-head p { margin-top: 1rem; color: #34483f; }
