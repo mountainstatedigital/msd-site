@@ -134,6 +134,8 @@ p { margin: 0 0 1em; }
 .price-row .what { font-weight: 600; }
 .price-row .what span { display: block; font-weight: 400; font-size: 0.95rem; color: #c3d0c6; }
 .price-note { margin: 1.25rem 0 0; font-size: 1rem; color: #c3d0c6; }
+.on-dark a, .price-note a { color: #f2c48d; }
+.on-dark a:hover, .price-note a:hover { color: #f6f8f4; }
 .lists h3 { margin-bottom: 0.75rem; }
 .lists ul { margin: 0 0 2rem; padding-left: 1.2rem; }
 .lists li { margin-bottom: 0.45rem; }
