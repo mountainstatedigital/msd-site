@@ -14,10 +14,10 @@ Mountain State Digital's own website. Static HTML and CSS on Cloudflare Pages (p
 - House rule: no em dashes or double hyphens anywhere, so no CSS custom properties and no HTML comments
 
 ## Facts source
-Pricing and offer come from Nic (Dec 16, 2026): $997 setup, $197 a month, $75 per change. Contact is sales@mountainstate.digital. No phone number until MSD has its GoHighLevel number.
+Pricing and offer come from Nic (Dec 16, 2026): $997 setup, $197 a month, $75 per change. Contact is sales@mountainstate.digital. Phone (304) 955-3165 (matches the Google Business Profile) is in the header, contact section, footer and business schema on every page.
 
 ## Contact form
-Builds an email to sales@ in the visitor's mail app (form.js). Swap for a GoHighLevel form once GHL is set up; keep the unchecked SMS consent box and its wording.
+form.js posts JSON to /api/lead (functions/api/lead.js, a Cloudflare Pages Function). It saves each request to D1 database msd-leads, table submissions (binding LEADS_DB), with a honeypot field (website), an Origin check and rate limits (3 per IP per 10 minutes, 40 per hour overall). After saving it calls the Worker msd-lead-notify (service binding LEAD_NOTIFY), which emails ops@mountainstate.digital through Cloudflare Email Service from leads@notify.mountainstate.digital. The email never blocks saving. If saving fails, the page shows a mailto link to sales@ with the visitor's details filled in. Bindings and the IP_SALT secret are set on the Pages project, for preview and production (both use the same database). Swap for a GoHighLevel form once GHL is set up; keep the unchecked SMS consent box and its wording.
 
 ## Rollback
 The coming soon page is saved on branch backup/coming-soon-2026-12-16 (commit 56f7ec6).

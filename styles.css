@@ -282,3 +282,19 @@ p { margin: 0 0 1em; }
   .page-hero { padding-top: 4.5rem; }
 }
 .band-dark .btn, .band-dark .btn:hover { color: #fbf9f3; }
+
+.navcall { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 44px; color: #14261f; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.navcall:hover { text-decoration: underline; }
+.navcall svg { width: 18px; height: 18px; flex: none; color: #a8480f; }
+.navcall .call-short { display: none; }
+@media (max-width: 719px) {
+  .site-nav { gap: 1rem; }
+  .navcall .call-long { display: none; }
+  .navcall .call-short { display: inline; }
+}
+.hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.form-thanks { background: #f6f8f4; color: #14261f; border-radius: 12px; padding: 1.75rem 1.5rem; }
+.form-thanks:focus { outline: 3px solid #f2c48d; }
+.form-thanks-title { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 1.5rem; margin: 0 0 0.5rem; }
+.form-thanks p:last-child { margin-bottom: 0; }
+.form-error a { color: #9c2a12; }
