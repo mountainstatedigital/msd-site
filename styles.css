@@ -279,3 +279,4 @@ p { margin: 0 0 1em; }
   .cta-grid { grid-template-columns: 1.4fr 1fr; gap: 4rem; }
   .page-hero { padding-top: 4.5rem; }
 }
+.band-dark .btn, .band-dark .btn:hover { color: #fbf9f3; }
