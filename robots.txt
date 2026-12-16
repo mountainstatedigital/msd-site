@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mountainstate.digital/sitemap.xml
