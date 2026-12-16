@@ -21,3 +21,8 @@ Builds an email to sales@ in the visitor's mail app (form.js). Swap for a GoHigh
 
 ## Rollback
 The coming soon page is saved on branch backup/coming-soon-2026-12-16 (commit 56f7ec6).
+
+## Pages (Dec 16, 2026 rebuild)
+Home, /website-cost/, /missed-call-text-back/, /cleaning-business-websites/, /auto-detailing-websites/, /barber-salon-websites/, /privacy/, /sms-terms/, 404. Header and footer are copied into every page; change all of them together.
+Owner's personal name is kept off every page on purpose. Legal pages say "a sole proprietorship based in Huntington, West Virginia".
+Rollback snapshot of the site before this rebuild: branch backup/pre-rebuild-2026-12-16.
