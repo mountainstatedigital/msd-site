@@ -1,6 +1,7 @@
 (function () {
   var form = document.getElementById("preview-form");
   if (!form) return;
+  var loadedAt = Date.now();
   var err = document.getElementById("form-error");
   var button = form.querySelector("button[type=submit]");
   var v = function (id) { var el = document.getElementById(id); return el ? el.value.trim() : ""; };
@@ -75,7 +76,9 @@
       details: v("f-what"),
       sms_consent: document.getElementById("f-sms").checked,
       page: window.location.pathname,
-      website: v("f-website")
+      website: v("f-website"),
+      via: "js",
+      fill_ms: Date.now() - loadedAt
     };
 
     fetch("/api/lead", {

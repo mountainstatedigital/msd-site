@@ -5,6 +5,21 @@ const LIMITS = { name: 120, business: 160, town: 120, email: 200, phone: 40, det
 const PER_IP_WINDOW_MIN = 10;
 const PER_IP_MAX = 3;
 const GLOBAL_HOUR_MAX = 40;
+const SPAM_HOUR_MAX = 60;
+const MIN_FILL_MS = 3000;
+const BLOCKED_EMAILS = ["axiyozoloci051@gmail.com", "aveyekoha655@gmail.com", "katnisshig@gmail.com"];
+const BLOCKED_NAMES = ["robertnop", "robertcoend"];
+
+// Requests that look like bots are kept with spam = 1 and seen = 1, so the
+// lead check and the email alert skip them but nothing real is ever lost.
+function spamReason(data, lead) {
+  if (BLOCKED_EMAILS.indexOf(lead.email.toLowerCase()) !== -1) return "blocked_sender";
+  if (BLOCKED_NAMES.indexOf(lead.name.toLowerCase().replace(/\s+/g, "")) !== -1) return "blocked_sender";
+  if (data.via !== "js") return "no_script";
+  const fill = Number(data.fill_ms);
+  if (!isFinite(fill) || fill < MIN_FILL_MS) return "too_fast";
+  return null;
+}
 
 function clean(value, max) {
   return String(value == null ? "" : value).replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, "").trim().slice(0, max);
@@ -90,10 +105,22 @@ export async function onRequestPost(context) {
       const recent = await env.LEADS_DB.prepare("SELECT COUNT(*) AS n FROM submissions WHERE ip_hash = ?1 AND created_at > ?2").bind(ipHash, windowStart).first();
       if (recent && recent.n >= PER_IP_MAX) return reply(request, 429, { ok: false, error: "rate_limited" });
     }
-    const hour = await env.LEADS_DB.prepare("SELECT COUNT(*) AS n FROM submissions WHERE created_at > ?1").bind(hourStart).first();
+    const createdAt = now.toISOString();
+    const reason = spamReason(data, lead);
+
+    if (reason) {
+      const spamHour = await env.LEADS_DB.prepare("SELECT COUNT(*) AS n FROM submissions WHERE spam = 1 AND created_at > ?1").bind(hourStart).first();
+      if (!spamHour || spamHour.n < SPAM_HOUR_MAX) {
+        await env.LEADS_DB.prepare(
+          "INSERT INTO submissions (created_at, name, business, town, email, phone, details, sms_consent, page, ip_hash, seen, seen_at, spam, spam_reason) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, 1, ?1, 1, ?11)"
+        ).bind(createdAt, lead.name, lead.business, lead.town, lead.email, lead.phone || null, lead.details || null, lead.sms, lead.page || null, ipHash, reason).run();
+      }
+      return reply(request, 200, { ok: true });
+    }
+
+    const hour = await env.LEADS_DB.prepare("SELECT COUNT(*) AS n FROM submissions WHERE spam = 0 AND created_at > ?1").bind(hourStart).first();
     if (hour && hour.n >= GLOBAL_HOUR_MAX) return reply(request, 429, { ok: false, error: "rate_limited" });
 
-    const createdAt = now.toISOString();
     const row = await env.LEADS_DB.prepare(
       "INSERT INTO submissions (created_at, name, business, town, email, phone, details, sms_consent, page, ip_hash) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10) RETURNING id"
     ).bind(createdAt, lead.name, lead.business, lead.town, lead.email, lead.phone || null, lead.details || null, lead.sms, lead.page || null, ipHash).first();
