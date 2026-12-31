@@ -6,7 +6,7 @@
 <title>Missed Call Text Back for Huntington, WV Businesses</title>
 <meta name="description" content="Missed call text back for Huntington businesses: when you can't answer, callers get a text with your booking link within a minute. Included with every site.">
 <link rel="canonical" href="https://mountainstate.digital/missed-call-text-back/">
-<meta name="theme-color" content="#1f4234">
+<meta name="theme-color" content="#0f2219">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -20,8 +20,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Mountain State Digital: websites that book jobs, Huntington, West Virginia">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css">
+<link rel="preload" href="/fonts/big-shoulders-display-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -77,95 +77,126 @@
 }
 </script>
 </head>
-<body>
+<body class="inner">
 <a class="skip" href="#main">Skip to content</a>
+<p class="draft-note" id="draft-note" hidden>Preview only. This design is not live on mountainstate.digital yet.</p>
 
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="/" aria-label="Mountain State Digital, home">
-      <svg viewBox="0 0 40 26" aria-hidden="true"><path fill="#6f8f7e" d="M0 26 L10 9 L17 17 L27 3 L40 26 Z"/><path fill="#1f4234" d="M0 26 L12 15 L20 21 L30 11 L40 26 Z"/></svg>
-      <span>Mountain State <span class="long">Digital</span></span>
-    </a>
-    <nav class="site-nav" aria-label="Main">
-      <a class="navlink" href="/#what-you-get">What you get</a>
-      <a class="navlink" href="/#pricing">Pricing</a>
-      <a class="navlink" href="/website-cost/">Website cost</a>
-      <a class="navlink" href="/#faq">FAQ</a>
-      <a class="navcall" href="tel:+13049553165" aria-label="Call (304) 955-3165"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><span class="call-long">(304) 955-3165</span><span class="call-short">Call</span></a>
-      <a class="btn btn-small" href="/#contact">Free preview</a>
-    </nav>
+<div class="rail" id="top-rail">
+  <div class="rail-clock" aria-hidden="true"><span id="rail-time">ET</span></div>
+  <p class="rail-place" aria-hidden="true" id="rail-where">Huntington, WV</p>
+  <div class="rail-meter" aria-hidden="true">
+    <svg class="rail-ridge" viewBox="0 0 24 200" preserveAspectRatio="none"><path d="M12 200 L4 168 L14 150 L6 118 L16 96 L8 70 L17 46 L10 24 L12 0" fill="none" stroke="#f3c79a" stroke-width="1.5" stroke-linejoin="round"/></svg>
+    <span class="rail-dot" id="rail-dot"></span>
   </div>
+  <div class="rail-elev" aria-hidden="true"><span id="rail-feet">564</span> ft</div>
+  <a class="rail-top" href="#main" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20 L9 8 L13 14 L16 10 L22 20 Z" fill="#0f2219"/></svg></a>
+</div>
+
+<header class="hdr" id="hdr">
+  <a class="hdr-brand" href="/" aria-label="Mountain State Digital, home">
+    <svg viewBox="0 0 40 26" aria-hidden="true"><path fill="#ff6a2b" d="M0 26 L10 9 L17 17 L27 3 L40 26 Z"/><path fill="#0f2219" d="M0 26 L12 15 L20 21 L30 11 L40 26 Z"/></svg>
+    <span class="hdr-word"><span>Mountain State</span><span>Digital</span></span>
+  </a>
+  <nav class="hdr-nav" aria-label="Main">
+    <a class="pill pill-paper hdr-call" href="tel:+13049553165"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><span class="call-long">Call (304) 955-3165</span><span class="call-short">Call</span></a>
+    <a class="pill pill-ember hdr-cta" href="/#contact">Free preview</a>
+    <button class="pill pill-paper hdr-menu" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="dots" aria-hidden="true"><i></i><i></i></span>Menu</button>
+  </nav>
 </header>
 
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu-inner" aria-label="Site sections">
+    <a class="menu-link" href="/#what-you-get">What you get</a>
+    <a class="menu-link" href="/#build">How it works</a>
+    <a class="menu-link" href="/#pricing">Pricing</a>
+    <a class="menu-link" href="/website-cost/">Website cost</a>
+    <a class="menu-link" href="/#faq">FAQ</a>
+    <a class="menu-link menu-link-ember" href="/#contact">Free preview</a>
+  </nav>
+  <p class="menu-foot"><a href="tel:+13049553165">(304) 955-3165</a><a href="mailto:sales@mountainstate.digital">sales@mountainstate.digital</a></p>
+</div>
+
 <main id="main">
-  <section class="page-hero" aria-labelledby="page-title">
-    <div class="wrap">
-      <p class="crumbs"><a href="/">Home</a> <span aria-hidden="true">/</span> Missed call text back</p>
-      <p class="eyebrow">Included with every site</p>
-      <h1 id="page-title">Missed call text back for Huntington service businesses.</h1>
-      <p class="lede">When you can't pick up, the caller gets a text from your business within a minute, with a link to book. You stay on the job, and the customer doesn't move on to the next number.</p>
-    </div>
-    <svg class="ridge ridge-sm" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
-      <path fill="#c3d0c6" d="M0 70 L160 30 L330 66 L520 18 L700 62 L900 26 L1060 70 L1200 34 V120 H0 Z"/>
-      <path fill="#6f8f7e" d="M0 96 L210 60 L420 92 L650 56 L860 94 L1200 64 V120 H0 Z"/>
-      <path fill="#1f4234" d="M0 112 L300 88 L600 110 L900 86 L1200 104 V120 H0 Z"/>
-    </svg>
-  </section>
-
-  <section class="section" aria-labelledby="how-mctb">
-    <div class="wrap two-col">
-      <div class="measure">
-        <h2 id="how-mctb">How it works</h2>
-        <ol class="plain-steps">
-          <li><strong>A customer calls your business number</strong> and you can't pick up. You're under a car, on a ladder or with another customer.</li>
-          <li><strong>Within about a minute, they get a text</strong> from your business with your name and a link to book.</li>
-          <li><strong>They book a time or text back</strong> with what they need. Their reply comes to you, so you can answer when your hands are free.</li>
-        </ol>
-        <p>We set up a business number that rings your cell phone. When a call to that number goes unanswered, the text goes out on its own. You write the message once, and we help you word it.</p>
+  <section class="phero phero-ink" aria-labelledby="page-title">
+    <div class="phero-grid" style="align-items:center">
+      <div>
+        <p class="crumbs reveal-hero"><a href="/">Home</a> <span aria-hidden="true">/</span> Missed call text back</p>
+        <p class="label reveal-hero">Included with every site</p>
+        <h1 id="page-title" class="ptitle reveal-hero rh2">Missed call text back <span class="ember-t">for Huntington service businesses.</span></h1>
+        <p class="plede reveal-hero rh3">When you can't pick up, the caller gets a text from your business within a minute, with a link to book. You stay on the job, and the customer doesn't move on to the next number.</p>
+        <div class="hero-actions reveal-hero rh4"><a class="btn btn-ember" href="/#contact">Get a free preview</a><a class="btn btn-line" href="tel:+13049553165">Call (304) 955-3165</a></div>
       </div>
-      <div class="sms" role="img" aria-label="Example text message: Hey, it's Ridgeline Auto Detail. Sorry we missed your call! Tap here to book a time, or reply with what you need and we'll call you back.">
-        <p class="who">Example text, sent 40 seconds after a missed call</p>
-        <p class="bubble">Hey, it's Ridgeline Auto Detail. Sorry we missed your call! Tap here to book a time, or reply with what you need and we'll call you back.</p>
-        <p class="meta">Ridgeline is a made up business for this example.</p>
+      <div class="phone" role="img" aria-label="Example: a missed call, then 40 seconds later a text from Ridgeline Auto Detail with a booking link, then a booked appointment.">
+        <div class="phone-top" aria-hidden="true"><span>Ridgeline Auto Detail</span><span>Business line</span></div>
+        <div aria-hidden="true">
+          <p class="ph-item ph-missed"><i>&times;</i>Missed call</p>
+          <p class="ph-item ph-time">40 seconds later</p>
+          <p class="ph-item ph-out">Hey, it's Ridgeline Auto Detail. Sorry we missed your call! Tap here to book a time, or reply with what you need and we'll call you back.</p>
+          <p class="ph-item ph-time">They tap the link</p>
+          <p class="ph-item"><span class="ph-booked">Booked: Saturday, 10:00 AM</span></p>
+        </div>
+        <p class="phone-cap">Example. Ridgeline is a made up business.</p>
       </div>
     </div>
   </section>
 
-  <section class="band-dark problem on-dark" aria-labelledby="why-mctb">
-    <div class="wrap"><div class="measure">
-      <h2 id="why-mctb">Most missed callers never leave a voicemail.</h2>
-      <p class="big" style="margin-top:1.25rem">Only about 15 percent of people who reach voicemail leave a message. The rest hang up and try the next business on the list.</p>
-      <p class="source">Source: Quo missed call study, 2026, 18 million business calls.</p>
-      <p class="big">A text that lands while they're still looking keeps you in the running without you stopping work.</p>
-    </div></div>
+  <section class="sec sec-chalk" aria-labelledby="how-mctb">
+    <div class="sec-in">
+      <h2 id="how-mctb" class="big-title big-title-md">How it works</h2>
+      <ol class="timeline stagger reveal">
+        <li><span class="tl-dot" aria-hidden="true">1</span><p class="tl-when">The phone rings</p><h3>A customer calls your business number</h3><p>And you can't pick up. You're under a car, on a ladder or with another customer.</p></li>
+        <li><span class="tl-dot" aria-hidden="true">2</span><p class="tl-when">Within about a minute</p><h3>They get a text from your business</h3><p>With your name and a link to book.</p></li>
+        <li><span class="tl-dot" aria-hidden="true">3</span><p class="tl-when">When your hands are free</p><h3>They book a time or text back</h3><p>With what they need. Their reply comes to you, so you can answer when your hands are free.</p></li>
+      </ol>
+      <p class="prose-big" style="max-width:46rem;margin-top:24px">We set up a business number that rings your cell phone. When a call to that number goes unanswered, the text goes out on its own. You write the message once, and we help you word it.</p>
+    </div>
   </section>
 
-  <section class="section" aria-labelledby="approve-mctb">
-    <div class="wrap two-col">
-      <div class="measure">
+  <section class="sec sec-ink" aria-labelledby="why-mctb">
+    <div class="sec-in two" style="align-items:center">
+      <div class="reveal">
+        <p class="stat-big" aria-hidden="true">15%</p>
+        <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="dots-key" aria-hidden="true"><span class="k-on">Leave a voicemail</span><span>Hang up</span></p>
+      </div>
+      <div class="prose">
+        <h2 id="why-mctb">Most missed callers never leave a voicemail.</h2>
+        <p class="prose-big">Only about 15 percent of people who reach voicemail leave a message. The rest hang up and try the next business on the list.</p>
+        <p class="note-sm">Source: Quo missed call study, 2026, 18 million business calls.</p>
+        <p class="prose-big">A text that lands while they're still looking keeps you in the running without you stopping work.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-paper" aria-labelledby="approve-mctb">
+    <div class="sec-in two">
+      <div class="prose">
         <h2 id="approve-mctb">Carrier approval comes first</h2>
         <p>Phone carriers require every business that texts customers to register first. It's how they cut down on spam. Until your business is approved, the text back stays off and calls work as normal.</p>
-        <p>We prepare the registration with you and build what the carriers look for on your website: a privacy policy, text message terms and a clear opt in. Approval time is up to the carriers, so we don't promise a date.</p>
+        <ol class="track">
+          <li>We prepare the registration with you</li>
+          <li>We build what the carriers look for on your website: a privacy policy, text message terms and a clear opt in</li>
+          <li>The carriers approve, and the text back turns on</li>
+        </ol>
+        <p class="note-sm">Approval time is up to the carriers, so we don't promise a date.</p>
       </div>
-      <div class="measure">
+      <div class="prose">
         <h2>Part of every site we build</h2>
         <p>Missed call text back isn't an add on. It's included in the $197 monthly along with hosting, your domain and the booking calendar.</p>
-      <div class="price-strip">
-        <p><strong>$997</strong> to build</p>
-        <p><strong>$197</strong> a month</p>
-        <p><strong>$75</strong> per change after launch</p>
-      </div>
-      <p class="small-note">The monthly covers hosting, your domain, the booking calendar, missed call text back and fixing the site if it goes down. Month to month. <a href="/#pricing">Full pricing</a>.</p>
+        <div class="mini-board">
+          <div><p class="mini-amt">$997</p><p class="mini-what">to build</p></div>
+          <div><p class="mini-amt hot">$197</p><p class="mini-what">a month</p></div>
+          <div><p class="mini-amt">$75</p><p class="mini-what">per change after launch</p></div>
+        </div>
+        <p class="note-sm">The monthly covers hosting, your domain, the booking calendar, missed call text back and fixing the site if it goes down. Month to month. <a href="/#pricing">Full pricing</a>.</p>
       </div>
     </div>
   </section>
 
-  <section class="section faq" aria-labelledby="faq-title">
-    <div class="wrap">
-      <div class="section-head measure">
-        <h2 id="faq-title">Questions</h2>
-      </div>
-      <div class="measure" style="max-width:46rem">
+  <section class="faq faq-sm sec-chalk" aria-labelledby="faq-title" style="background:#f1ece0">
+    <div class="faq-in">
+      <h2 id="faq-title" class="big-title big-title-md">Questions</h2>
+      <div class="faq-list">
         <details>
           <summary>Do I need a new phone number?</summary>
           <p>We set up a business number that rings your cell. Customers call that number, and it's the one shown on your website. Your personal number stays private.</p>
@@ -186,50 +217,55 @@
     </div>
   </section>
 
-  <section class="band-dark cta on-dark" aria-labelledby="cta-title">
-    <div class="wrap cta-grid">
+  <section class="cta" aria-labelledby="cta-title">
+    <div class="cta-in">
+      <h2 id="cta-title">Stop losing jobs to voicemail.</h2>
       <div>
-        <h2 id="cta-title">Stop losing jobs to voicemail.</h2>
-        <p style="margin-top:1.1rem">Ask for a free preview of your site. We'll show you how booking and text back fit your business.</p>
-      </div>
-      <div class="cta-actions">
-        <a class="btn" href="/#contact">Get a free preview</a>
-        <p style="margin:0.9rem 0 0">Or email <a href="mailto:sales@mountainstate.digital">sales@mountainstate.digital</a></p>
+        <p>Ask for a free preview of your site. We'll show you how booking and text back fit your business.</p>
+        <a class="btn btn-ink" href="/#contact">Get a free preview</a>
+        <p class="cta-mail" style="margin-top:16px">Or email <a href="mailto:sales@mountainstate.digital">sales@mountainstate.digital</a></p>
       </div>
     </div>
   </section>
+
 </main>
 
-<footer class="site-footer">
-  <div class="wrap foot-grid">
-    <div>
+<footer class="foot">
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"><span>Built in Huntington</span><b></b><span>Booked by phone</span><b></b><span>Month to month</span><b></b><span>Built in Huntington</span><b></b><span>Booked by phone</span><b></b><span>Month to month</span><b></b><span>Built in Huntington</span><b></b><span>Booked by phone</span><b></b><span>Month to month</span><b></b></div></div>
+  <div class="foot-in">
+    <div class="foot-nap">
       <p class="foot-brand">Mountain State Digital</p>
-      <p style="margin:0">Web design for local service businesses. Huntington, West Virginia.</p>
-      <p style="margin:0"><a href="tel:+13049553165">(304) 955-3165</a></p>
-      <p style="margin:0"><a href="mailto:sales@mountainstate.digital">sales@mountainstate.digital</a></p>
+      <p>Web design for local service businesses. Huntington, West Virginia.</p>
+      <p><a href="tel:+13049553165">(304) 955-3165</a></p>
+      <p><a href="mailto:sales@mountainstate.digital">sales@mountainstate.digital</a></p>
     </div>
-    <div class="foot-cols">
-      <div>
-        <p class="foot-head">Websites for</p>
-        <ul class="foot-list">
-          <li><a href="/cleaning-business-websites/">Cleaning businesses</a></li>
-          <li><a href="/auto-detailing-websites/">Auto detailers</a></li>
-          <li><a href="/barber-salon-websites/">Barbershops and salons</a></li>
-        </ul>
-      </div>
-      <div>
-        <p class="foot-head">More</p>
-        <ul class="foot-list">
-          <li><a href="/website-cost/">Website cost</a></li>
-          <li><a href="/missed-call-text-back/">Missed call text back</a></li>
-          <li><a href="/privacy/">Privacy policy</a></li>
-          <li><a href="/sms-terms/">SMS terms</a></li>
-        </ul>
-      </div>
+    <div class="foot-col">
+      <p class="foot-head">Websites for</p>
+      <ul>
+        <li><a href="/cleaning-business-websites/">Cleaning businesses</a></li>
+        <li><a href="/auto-detailing-websites/">Auto detailers</a></li>
+        <li><a href="/barber-salon-websites/">Barbershops and salons</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">More</p>
+      <ul>
+        <li><a href="/website-cost/">Website cost</a></li>
+        <li><a href="/missed-call-text-back/">Missed call text back</a></li>
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/sms-terms/">SMS terms</a></li>
+      </ul>
     </div>
   </div>
-  <div class="wrap"><p class="fine">&copy; 2026 Mountain State Digital. Serving Huntington, Barboursville, Ashland, Ironton and the Tri-State.</p></div>
+  <p class="foot-giant" aria-hidden="true"><span>Mountain</span><span>State</span></p>
+  <p class="foot-fine">&copy; 2026 Mountain State Digital. Serving Huntington, Barboursville, Ashland, Ironton and the Tri-State.</p>
 </footer>
 
+<div class="mbar" id="mbar">
+  <a class="mbar-call" href="tel:+13049553165">Call (304) 955-3165</a>
+  <a class="mbar-cta" href="/#contact">Free preview</a>
+</div>
+
+<script src="/site.js" defer></script>
 </body>
 </html>

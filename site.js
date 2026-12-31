@@ -18,8 +18,8 @@
     document.head.appendChild(robots);
   }
 
-  var hero = document.querySelector(".hero");
-  function heroIn() { if (hero) hero.classList.add("is-in"); }
+  var heroes = document.querySelectorAll(".hero, .phero");
+  function heroIn() { Array.prototype.forEach.call(heroes, function (h) { h.classList.add("is-in"); }); }
   if (reduce) heroIn();
   else if (document.fonts && document.fonts.ready) {
     var done = false;
@@ -83,8 +83,9 @@
     document.addEventListener("keydown", function (e) { if (e.key === "Escape" && menuOpen) { setMenu(false); menuBtn.focus(); } });
   }
 
-  var fill = $("fill-text"), words = [];
-  if (fill) {
+  var fills = Array.prototype.slice.call(document.querySelectorAll(".fill-text")).map(function (el) { return { el: el, words: [] }; });
+  fills.forEach(function (f) {
+    var fill = f.el, words = f.words;
     var walk = function (node, inEm) {
       Array.prototype.slice.call(node.childNodes).forEach(function (n) {
         if (n.nodeType === 3) {
@@ -103,7 +104,7 @@
     };
     walk(fill, false);
     if (reduce) words.forEach(function (w) { w.classList.add("on"); });
-  }
+  });
 
   var pile = $("pile"), cards = [], words3 = null;
   var LAND = [-7, 5, -3, 8], DX = [-46, 34, -14, 24], DY = [-14, 8, -4, 18], SIDE = [1, -1, 1, -1];
@@ -147,13 +148,14 @@
 
     if (!reduce && sun && y < vh * 1.2) sun.style.transform = "translateY(" + (y * 0.3) + "px)";
 
-    if (fill && !reduce) {
-      var fr = fill.getBoundingClientRect();
+    if (!reduce) fills.forEach(function (f) {
+      var fr = f.el.getBoundingClientRect();
+      if (fr.top > vh || fr.bottom < 0) return;
       var start = vh * 0.82, end = vh * 0.42;
       var fp = clamp((start - fr.top) / ((start - end) + fr.height), 0, 1);
-      var n = Math.round(fp * words.length);
-      for (var i = 0; i < words.length; i += 1) words[i].classList.toggle("on", i < n);
-    }
+      var n = Math.round(fp * f.words.length);
+      for (var i = 0; i < f.words.length; i += 1) f.words[i].classList.toggle("on", i < n);
+    });
 
     if (cards.length) {
       var pr = pile.getBoundingClientRect();
@@ -193,7 +195,7 @@
   document.addEventListener("focusin", function () { setTimeout(onScroll, 0); });
   frame();
 
-  var revealTargets = Array.prototype.slice.call(document.querySelectorAll(".mline, .foot-giant, .build-head"));
+  var revealTargets = Array.prototype.slice.call(document.querySelectorAll(".mline, .foot-giant, .build-head, .reveal"));
   var rows = Array.prototype.slice.call(document.querySelectorAll(".build .row"));
   rows.forEach(function (r) { r.classList.add("rise"); });
   if ("IntersectionObserver" in window && !reduce) {
@@ -216,6 +218,24 @@
     rows.forEach(function (r) { rowIo.observe(r); });
   } else {
     revealTargets.concat(rows).forEach(function (el) { el.classList.add("is-in"); });
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll(".stagger"), function (list) {
+    Array.prototype.forEach.call(list.children, function (c, i) { c.style.transitionDelay = (i * 0.08) + "s"; });
+  });
+
+  var jobIn = $("job-value"), jobOut = $("jobs-out");
+  if (jobIn && jobOut) {
+    var calc = function () {
+      var v = parseFloat(String(jobIn.value).replace(/[^0-9.]/g, ""));
+      if (!v || v <= 0) { jobOut.textContent = "Enter what one job is worth to you."; return; }
+      var n = 197 / v;
+      var r = Math.round(n * 10) / 10;
+      var txt = n < 1 ? "Less than one extra job a month covers the $197." : r === 1 ? "About one extra job a month covers the $197." : "About " + r + " extra jobs a month cover the $197.";
+      jobOut.textContent = txt;
+    };
+    jobIn.addEventListener("input", calc);
+    calc();
   }
 
   var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));

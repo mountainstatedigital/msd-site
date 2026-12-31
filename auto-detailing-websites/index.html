@@ -6,7 +6,7 @@
 <title>Websites for Auto Detailing Businesses in Huntington, WV</title>
 <meta name="description" content="Websites for auto detailers in Huntington, WV: packages and prices by vehicle, photos of your work, online booking and missed call text back. $997 setup.">
 <link rel="canonical" href="https://mountainstate.digital/auto-detailing-websites/">
-<meta name="theme-color" content="#1f4234">
+<meta name="theme-color" content="#0f2219">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -20,8 +20,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Mountain State Digital: websites that book jobs, Huntington, West Virginia">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css">
+<link rel="preload" href="/fonts/big-shoulders-display-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -77,46 +77,75 @@
 }
 </script>
 </head>
-<body>
+<body class="inner">
 <a class="skip" href="#main">Skip to content</a>
+<p class="draft-note" id="draft-note" hidden>Preview only. This design is not live on mountainstate.digital yet.</p>
 
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="/" aria-label="Mountain State Digital, home">
-      <svg viewBox="0 0 40 26" aria-hidden="true"><path fill="#6f8f7e" d="M0 26 L10 9 L17 17 L27 3 L40 26 Z"/><path fill="#1f4234" d="M0 26 L12 15 L20 21 L30 11 L40 26 Z"/></svg>
-      <span>Mountain State <span class="long">Digital</span></span>
-    </a>
-    <nav class="site-nav" aria-label="Main">
-      <a class="navlink" href="/#what-you-get">What you get</a>
-      <a class="navlink" href="/#pricing">Pricing</a>
-      <a class="navlink" href="/website-cost/">Website cost</a>
-      <a class="navlink" href="/#faq">FAQ</a>
-      <a class="navcall" href="tel:+13049553165" aria-label="Call (304) 955-3165"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><span class="call-long">(304) 955-3165</span><span class="call-short">Call</span></a>
-      <a class="btn btn-small" href="/#contact">Free preview</a>
-    </nav>
+<div class="rail" id="top-rail">
+  <div class="rail-clock" aria-hidden="true"><span id="rail-time">ET</span></div>
+  <p class="rail-place" aria-hidden="true" id="rail-where">Huntington, WV</p>
+  <div class="rail-meter" aria-hidden="true">
+    <svg class="rail-ridge" viewBox="0 0 24 200" preserveAspectRatio="none"><path d="M12 200 L4 168 L14 150 L6 118 L16 96 L8 70 L17 46 L10 24 L12 0" fill="none" stroke="#f3c79a" stroke-width="1.5" stroke-linejoin="round"/></svg>
+    <span class="rail-dot" id="rail-dot"></span>
   </div>
+  <div class="rail-elev" aria-hidden="true"><span id="rail-feet">564</span> ft</div>
+  <a class="rail-top" href="#main" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20 L9 8 L13 14 L16 10 L22 20 Z" fill="#0f2219"/></svg></a>
+</div>
+
+<header class="hdr" id="hdr">
+  <a class="hdr-brand" href="/" aria-label="Mountain State Digital, home">
+    <svg viewBox="0 0 40 26" aria-hidden="true"><path fill="#ff6a2b" d="M0 26 L10 9 L17 17 L27 3 L40 26 Z"/><path fill="#0f2219" d="M0 26 L12 15 L20 21 L30 11 L40 26 Z"/></svg>
+    <span class="hdr-word"><span>Mountain State</span><span>Digital</span></span>
+  </a>
+  <nav class="hdr-nav" aria-label="Main">
+    <a class="pill pill-paper hdr-call" href="tel:+13049553165"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><span class="call-long">Call (304) 955-3165</span><span class="call-short">Call</span></a>
+    <a class="pill pill-ember hdr-cta" href="/#contact">Free preview</a>
+    <button class="pill pill-paper hdr-menu" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="dots" aria-hidden="true"><i></i><i></i></span>Menu</button>
+  </nav>
 </header>
 
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu-inner" aria-label="Site sections">
+    <a class="menu-link" href="/#what-you-get">What you get</a>
+    <a class="menu-link" href="/#build">How it works</a>
+    <a class="menu-link" href="/#pricing">Pricing</a>
+    <a class="menu-link" href="/website-cost/">Website cost</a>
+    <a class="menu-link" href="/#faq">FAQ</a>
+    <a class="menu-link menu-link-ember" href="/#contact">Free preview</a>
+  </nav>
+  <p class="menu-foot"><a href="tel:+13049553165">(304) 955-3165</a><a href="mailto:sales@mountainstate.digital">sales@mountainstate.digital</a></p>
+</div>
+
 <main id="main">
-  <section class="page-hero" aria-labelledby="page-title">
-    <div class="wrap">
-      <p class="crumbs"><a href="/">Home</a> <span aria-hidden="true">/</span> Auto detailing websites</p>
-      <p class="eyebrow">Websites for local trades</p>
-      <h1 id="page-title">Websites for auto detailers in Huntington.</h1>
-      <p class="lede">Detailing is sold on photos and packages. We build a site that shows your work, lays out your packages by vehicle size and lets customers book a time from their phone.</p>
+  <section class="phero phero-ink" aria-labelledby="page-title">
+    <div class="phero-grid" style="align-items:center">
+      <div>
+        <p class="crumbs reveal-hero"><a href="/">Home</a> <span aria-hidden="true">/</span> Auto detailing websites</p>
+        <p class="label reveal-hero">Websites for local trades</p>
+        <h1 id="page-title" class="ptitle reveal-hero rh2">Websites for auto detailers <span class="ember-t">in Huntington.</span></h1>
+        <p class="plede reveal-hero rh3">Detailing is sold on photos and packages. We build a site that shows your work, lays out your packages by vehicle size and lets customers book a time from their phone.</p>
+        <div class="hero-actions reveal-hero rh4"><a class="btn btn-ember" href="/#contact">Get a free preview</a><a class="btn btn-line" href="tel:+13049553165">Call (304) 955-3165</a></div>
+      </div>
+      <div class="pkg reveal-hero rh3" role="img" aria-label="Example package grid: interior, exterior and full detail, each with a price for cars, trucks and SUVs.">
+        <p class="pkg-head" aria-hidden="true">Example package page</p>
+        <table aria-hidden="true">
+          <thead><tr><th></th><th>Car</th><th>Truck</th><th>SUV</th></tr></thead>
+          <tbody>
+            <tr><th>Interior</th><td>Your price</td><td>Your price</td><td>Your price</td></tr>
+            <tr><th>Exterior</th><td>Your price</td><td>Your price</td><td>Your price</td></tr>
+            <tr><th>Full</th><td>Your price</td><td class="pick">Book</td><td>Your price</td></tr>
+          </tbody>
+        </table>
+        <p class="pkg-cap" aria-hidden="true">Your packages and prices go here, by vehicle size.</p>
+      </div>
     </div>
-    <svg class="ridge ridge-sm" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
-      <path fill="#c3d0c6" d="M0 70 L160 30 L330 66 L520 18 L700 62 L900 26 L1060 70 L1200 34 V120 H0 Z"/>
-      <path fill="#6f8f7e" d="M0 96 L210 60 L420 92 L650 56 L860 94 L1200 64 V120 H0 Z"/>
-      <path fill="#1f4234" d="M0 112 L300 88 L600 110 L900 86 L1200 104 V120 H0 Z"/>
-    </svg>
   </section>
 
-  <section class="section" aria-labelledby="need-title">
-    <div class="wrap two-col">
-      <div class="measure">
-        <h2 id="need-title">What detailing customers look for</h2>
-        <ul class="ticks">
+  <section class="sec sec-ink" aria-labelledby="need-title" style="padding-top:0">
+    <div class="sec-in two">
+      <div>
+        <h2 id="need-title" class="big-title big-title-md big-title-paper">What detailing customers look for</h2>
+        <ul class="checks stagger reveal">
           <li>Photos of cars you've actually done, not stock pictures</li>
           <li>Packages with prices for cars, trucks and SUVs</li>
           <li>Whether you're mobile, have a shop or both</li>
@@ -124,41 +153,47 @@
           <li>An easy way to book without calling</li>
         </ul>
       </div>
-      <div class="measure">
+      <div class="prose" style="align-self:end">
         <h2>Pages that match what people search</h2>
         <p>People search for the job they want done: "interior detailing Huntington", "ceramic coating near me", "mobile detailing Ashland KY". Each main service you offer gets a page of its own, so the right customer lands on the right page.</p>
         <p>Your packages sit on one clear price page, with what's included in each, so nobody has to call just to ask what "full detail" means to you.</p>
       </div>
     </div>
+    <div class="chips" aria-hidden="true"><div class="chips-track"><span>interior detailing Huntington</span><span>ceramic coating near me</span><span>mobile detailing Ashland KY</span><span>full detail price</span><span>headlight restoration</span><span>interior detailing Huntington</span><span>ceramic coating near me</span><span>mobile detailing Ashland KY</span><span>full detail price</span><span>headlight restoration</span></div></div>
   </section>
 
-  <section class="section-tight demo" aria-labelledby="extra-title">
-    <div class="wrap"><div class="measure">
-      <h2 id="extra-title">Built for a business that's always mid job</h2>
-        <p>Your hands are wet and your phone is in the truck. Missed call text back sends every missed caller a text with your booking link, so the customer books instead of calling the next detailer.</p>
-        <p>Booking can ask for the vehicle type and the package up front, so you know how long to block off. If you're mobile, the site lists the towns you'll drive to.</p>
-    </div></div>
-  </section>
-
-  <section class="section" aria-labelledby="price-title">
-    <div class="wrap"><div class="measure">
-      <h2 id="price-title">What it costs</h2>
-      <p style="margin-top:1rem">Same price for every trade. Compare it to a builder or a custom build on our <a href="/website-cost/">website cost page</a>.</p>
-      <div class="price-strip">
-        <p><strong>$997</strong> to build</p>
-        <p><strong>$197</strong> a month</p>
-        <p><strong>$75</strong> per change after launch</p>
+  <section class="sec sec-ember" aria-labelledby="extra-title">
+    <div class="sec-in">
+      <h2 id="extra-title" class="label">Built for a business that's always mid job</h2>
+      <p class="prose-big" style="font-size:clamp(1.8rem,4.6vw,4.2rem);line-height:1.04;letter-spacing:-0.045em;max-width:22ch">Your hands are wet and your phone is in the truck.</p>
+      <div class="two" style="margin-top:32px">
+        <p class="prose" style="font-weight:600">Missed call text back sends every missed caller a text with your booking link, so the customer books instead of calling the next detailer.</p>
+        <p class="prose" style="font-weight:600">Booking can ask for the vehicle type and the package up front, so you know how long to block off. If you're mobile, the site lists the towns you'll drive to.</p>
       </div>
-      <p class="small-note">The monthly covers hosting, your domain, the booking calendar, missed call text back and fixing the site if it goes down. Month to month. <a href="/#pricing">Full pricing</a>.</p>
-    </div></div>
+    </div>
   </section>
 
-  <section class="section faq" aria-labelledby="faq-title">
-    <div class="wrap">
-      <div class="section-head measure">
-        <h2 id="faq-title">Questions</h2>
+  <section class="sec sec-paper" aria-labelledby="price-title">
+    <div class="sec-in two" style="align-items:end">
+      <div class="prose">
+        <h2 id="price-title" class="big-title big-title-md">What it costs</h2>
+        <p style="margin-top:20px">Same price for every trade. Compare it to a builder or a custom build on our <a href="/website-cost/">website cost page</a>.</p>
       </div>
-      <div class="measure" style="max-width:46rem">
+      <div>
+        <div class="mini-board">
+          <div><p class="mini-amt">$997</p><p class="mini-what">to build</p></div>
+          <div><p class="mini-amt hot">$197</p><p class="mini-what">a month</p></div>
+          <div><p class="mini-amt">$75</p><p class="mini-what">per change after launch</p></div>
+        </div>
+        <p class="note-sm">The monthly covers hosting, your domain, the booking calendar, missed call text back and fixing the site if it goes down. Month to month. <a href="/#pricing">Full pricing</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq faq-sm" aria-labelledby="faq-title" style="background:#f1ece0">
+    <div class="faq-in">
+      <h2 id="faq-title" class="big-title big-title-md">Questions</h2>
+      <div class="faq-list">
         <details>
           <summary>Can I show before and after photos?</summary>
           <p>Yes, and you should. They're the strongest thing on a detailing site. Phone photos are fine.</p>
@@ -175,50 +210,55 @@
     </div>
   </section>
 
-  <section class="band-dark cta on-dark" aria-labelledby="cta-title">
-    <div class="wrap cta-grid">
+  <section class="cta" aria-labelledby="cta-title">
+    <div class="cta-in">
+      <h2 id="cta-title">Get a free preview of your detailing site.</h2>
       <div>
-        <h2 id="cta-title">Get a free preview of your detailing site.</h2>
-        <p style="margin-top:1.1rem">Send your business name and town. We'll build a concept homepage from what's already public about you and send you the link. No payment, no card.</p>
-      </div>
-      <div class="cta-actions">
-        <a class="btn" href="/#contact">Get a free preview</a>
-        <p style="margin:0.9rem 0 0">Or email <a href="mailto:sales@mountainstate.digital">sales@mountainstate.digital</a></p>
+        <p>Send your business name and town. We'll build a concept homepage from what's already public about you and send you the link. No payment, no card.</p>
+        <a class="btn btn-ink" href="/#contact">Get a free preview</a>
+        <p class="cta-mail" style="margin-top:16px">Or email <a href="mailto:sales@mountainstate.digital">sales@mountainstate.digital</a></p>
       </div>
     </div>
   </section>
+
 </main>
 
-<footer class="site-footer">
-  <div class="wrap foot-grid">
-    <div>
+<footer class="foot">
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"><span>Built in Huntington</span><b></b><span>Booked by phone</span><b></b><span>Month to month</span><b></b><span>Built in Huntington</span><b></b><span>Booked by phone</span><b></b><span>Month to month</span><b></b><span>Built in Huntington</span><b></b><span>Booked by phone</span><b></b><span>Month to month</span><b></b></div></div>
+  <div class="foot-in">
+    <div class="foot-nap">
       <p class="foot-brand">Mountain State Digital</p>
-      <p style="margin:0">Web design for local service businesses. Huntington, West Virginia.</p>
-      <p style="margin:0"><a href="tel:+13049553165">(304) 955-3165</a></p>
-      <p style="margin:0"><a href="mailto:sales@mountainstate.digital">sales@mountainstate.digital</a></p>
+      <p>Web design for local service businesses. Huntington, West Virginia.</p>
+      <p><a href="tel:+13049553165">(304) 955-3165</a></p>
+      <p><a href="mailto:sales@mountainstate.digital">sales@mountainstate.digital</a></p>
     </div>
-    <div class="foot-cols">
-      <div>
-        <p class="foot-head">Websites for</p>
-        <ul class="foot-list">
-          <li><a href="/cleaning-business-websites/">Cleaning businesses</a></li>
-          <li><a href="/auto-detailing-websites/">Auto detailers</a></li>
-          <li><a href="/barber-salon-websites/">Barbershops and salons</a></li>
-        </ul>
-      </div>
-      <div>
-        <p class="foot-head">More</p>
-        <ul class="foot-list">
-          <li><a href="/website-cost/">Website cost</a></li>
-          <li><a href="/missed-call-text-back/">Missed call text back</a></li>
-          <li><a href="/privacy/">Privacy policy</a></li>
-          <li><a href="/sms-terms/">SMS terms</a></li>
-        </ul>
-      </div>
+    <div class="foot-col">
+      <p class="foot-head">Websites for</p>
+      <ul>
+        <li><a href="/cleaning-business-websites/">Cleaning businesses</a></li>
+        <li><a href="/auto-detailing-websites/">Auto detailers</a></li>
+        <li><a href="/barber-salon-websites/">Barbershops and salons</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">More</p>
+      <ul>
+        <li><a href="/website-cost/">Website cost</a></li>
+        <li><a href="/missed-call-text-back/">Missed call text back</a></li>
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/sms-terms/">SMS terms</a></li>
+      </ul>
     </div>
   </div>
-  <div class="wrap"><p class="fine">&copy; 2026 Mountain State Digital. Serving Huntington, Barboursville, Ashland, Ironton and the Tri-State.</p></div>
+  <p class="foot-giant" aria-hidden="true"><span>Mountain</span><span>State</span></p>
+  <p class="foot-fine">&copy; 2026 Mountain State Digital. Serving Huntington, Barboursville, Ashland, Ironton and the Tri-State.</p>
 </footer>
 
+<div class="mbar" id="mbar">
+  <a class="mbar-call" href="tel:+13049553165">Call (304) 955-3165</a>
+  <a class="mbar-cta" href="/#contact">Free preview</a>
+</div>
+
+<script src="/site.js" defer></script>
 </body>
 </html>
