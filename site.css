@@ -563,3 +563,5 @@ em .wd.on,.wd.em.on{color: #b4440f}
 .nf .hero-sun{bottom: 12%;right: 12%;width: clamp(120px,22vw,320px)}
 @media (prefers-reduced-motion: reduce){.js .reveal,.js .stagger.reveal > *,.js .phero .reveal-hero,.js .phero .ph-item,.js .phero .sitemap li,.js .phero .pkg td,.js .lane-bar,.js .dotgrid i{opacity: 1 !important;transform: none !important}
 .chips-track,.pole{animation: none !important}}
+.hdr-brand,.pill-paper{box-shadow:0 0 0 1.5px rgba(15,34,25,0.2),0 6px 18px -8px rgba(15,34,25,0.35)}
+.phero-grid .ptitle{font-size:clamp(2.8rem,6vw,6.2rem)}
