@@ -32,8 +32,8 @@
   function tick() {
     if (!timeEl) return;
     try {
-      timeEl.textContent = "Huntington " + new Date().toLocaleTimeString("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit" }) + " ET";
-    } catch (e) { timeEl.textContent = "Huntington, WV"; }
+      timeEl.textContent = new Date().toLocaleTimeString("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit" }) + " ET";
+    } catch (e) { timeEl.textContent = "ET"; }
   }
   tick();
   setInterval(tick, 30000);
@@ -134,8 +134,8 @@
     if (feetEl) {
       var ft = Math.round(LOW + (HIGH - LOW) * p);
       feetEl.textContent = ft.toLocaleString("en-US");
-      whereEl.textContent = p < 0.04 ? "Huntington" : p > 0.97 ? "Spruce Knob" : "Climbing";
-      dotEl.style.transform = "translateY(" + (6 - p * 200) + "px)";
+      whereEl.textContent = p < 0.04 ? "Huntington, WV" : p > 0.97 ? "Spruce Knob, WV" : "Climbing";
+      dotEl.style.transform = "translateY(" + (6 - p * 150) + "px)";
     }
 
     if (hdr && !menuOpen) {
@@ -176,8 +176,7 @@
     if (field && !reduce) {
       var br = field.getBoundingClientRect();
       if (br.top < vh && br.bottom > 0) {
-        var q = clamp((vh - br.top) / (vh * 0.9), 0, 1);
-        q = easeOut(q);
+        var q = clamp((vh - br.top) / (vh * 0.85), 0, 1);
         if (q >= 1) field.style.clipPath = "";
         else field.style.clipPath = "inset(0 " + ((1 - q) * 22) + "% round " + Math.round((1 - q) * vh * 0.5) + "px)";
       }
@@ -194,7 +193,7 @@
   document.addEventListener("focusin", function () { setTimeout(onScroll, 0); });
   frame();
 
-  var revealTargets = Array.prototype.slice.call(document.querySelectorAll(".mline, .foot-giant"));
+  var revealTargets = Array.prototype.slice.call(document.querySelectorAll(".mline, .foot-giant, .build-head"));
   var rows = Array.prototype.slice.call(document.querySelectorAll(".build .row"));
   rows.forEach(function (r) { r.classList.add("rise"); });
   if ("IntersectionObserver" in window && !reduce) {
