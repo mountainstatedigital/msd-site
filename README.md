@@ -26,3 +26,12 @@ The coming soon page is saved on branch backup/coming-soon-2026-12-16 (commit 56
 Home, /website-cost/, /missed-call-text-back/, /cleaning-business-websites/, /auto-detailing-websites/, /barber-salon-websites/, /privacy/, /sms-terms/, 404. Header and footer are copied into every page; change all of them together.
 Owner's personal name is kept off every page on purpose. Legal pages say "a sole proprietorship based in Huntington, West Virginia".
 Rollback snapshot of the site before this rebuild: branch backup/pre-rebuild-2026-12-16.
+
+## Homepage redesign preview (Dec 31, 2026, branch redesign/uberdesigner-2026-12-31)
+Not live. Preview only until Nic approves. Only index.html changed look; other pages still use styles.css.
+- Built from uberdesigner free templates: Deep End (structure and motion: rail, giant condensed caps, word fill, card pile, word mosaic, timetable rows, hover lists, marquee) and DJ Zak (dark with hot orange, rolling menu letters, giant words across the foot). Mask Reveal timing from uberdesigner's text animation tool, done in plain CSS.
+- Files: index.html, home.css, home.js (no libraries). form.js and /api/lead unchanged.
+- Fonts: Big Shoulders Display 900 and Schibsted Grotesk (variable), OFL, self-hosted in /fonts.
+- Colors: paper #fbf7ee, chalk #f1ece0, ink #0f2219, forest #1f4234, deep #173327, ember #ff6a2b, ember text on paper #b4440f, sand #f3c79a.
+- Signature: the climb. The left rail counts elevation from Huntington (564 ft) to Spruce Knob (4,863 ft) as you scroll; ridge seams between sections.
+- On *.pages.dev the page shows a "Preview only" note and adds noindex.

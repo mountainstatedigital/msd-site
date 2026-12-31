@@ -6,7 +6,7 @@
 <title>Web Design in Huntington, WV | Mountain State Digital</title>
 <meta name="description" content="Custom websites with online booking, tap to call and missed call text back for Huntington and Tri-State service businesses. $997 setup, $197 a month.">
 <link rel="canonical" href="https://mountainstate.digital/">
-<meta name="theme-color" content="#1f4234">
+<meta name="theme-color" content="#0f2219">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -20,8 +20,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Mountain State Digital: websites that book jobs, Huntington, West Virginia">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css">
+<link rel="preload" href="/fonts/big-shoulders-display-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/home.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -155,170 +155,232 @@
 }
 </script>
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#main">Skip to content</a>
+<p class="draft-note" id="draft-note" hidden>Preview only. This design is not live on mountainstate.digital yet.</p>
 
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="/" aria-label="Mountain State Digital, home">
-      <svg viewBox="0 0 40 26" aria-hidden="true"><path fill="#6f8f7e" d="M0 26 L10 9 L17 17 L27 3 L40 26 Z"/><path fill="#1f4234" d="M0 26 L12 15 L20 21 L30 11 L40 26 Z"/></svg>
-      <span>Mountain State <span class="long">Digital</span></span>
-    </a>
-    <nav class="site-nav" aria-label="Main">
-      <a class="navlink" href="/#what-you-get">What you get</a>
-      <a class="navlink" href="/#pricing">Pricing</a>
-      <a class="navlink" href="/website-cost/">Website cost</a>
-      <a class="navlink" href="/#faq">FAQ</a>
-      <a class="navcall" href="tel:+13049553165" aria-label="Call (304) 955-3165"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><span class="call-long">(304) 955-3165</span><span class="call-short">Call</span></a>
-      <a class="btn btn-small" href="/#contact">Free preview</a>
-    </nav>
+<div class="rail" id="top-rail">
+  <div class="rail-clock" aria-hidden="true"><span id="rail-time">Huntington</span></div>
+  <p class="rail-place" aria-hidden="true">Huntington, West Virginia</p>
+  <div class="rail-meter" aria-hidden="true">
+    <svg class="rail-ridge" viewBox="0 0 24 200" preserveAspectRatio="none"><path d="M12 200 L4 168 L14 150 L6 118 L16 96 L8 70 L17 46 L10 24 L12 0" fill="none" stroke="#f3c79a" stroke-width="1.5" stroke-linejoin="round"/></svg>
+    <span class="rail-dot" id="rail-dot"></span>
   </div>
+  <div class="rail-elev" aria-hidden="true"><span id="rail-feet">564</span> ft<span class="rail-where" id="rail-where">Huntington</span></div>
+  <a class="rail-top" href="#main" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20 L9 8 L13 14 L16 10 L22 20 Z" fill="#0f2219"/></svg></a>
+</div>
+
+<header class="hdr" id="hdr">
+  <a class="hdr-brand" href="/" aria-label="Mountain State Digital, home">
+    <svg viewBox="0 0 40 26" aria-hidden="true"><path fill="#ff6a2b" d="M0 26 L10 9 L17 17 L27 3 L40 26 Z"/><path fill="#0f2219" d="M0 26 L12 15 L20 21 L30 11 L40 26 Z"/></svg>
+    <span class="hdr-word"><span>Mountain State</span><span>Digital</span></span>
+  </a>
+  <nav class="hdr-nav" aria-label="Main">
+    <a class="pill pill-paper hdr-call" href="tel:+13049553165"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><span class="call-long">Call (304) 955-3165</span><span class="call-short">Call</span></a>
+    <a class="pill pill-ember hdr-cta" href="#contact">Free preview</a>
+    <button class="pill pill-paper hdr-menu" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="dots" aria-hidden="true"><i></i><i></i></span>Menu</button>
+  </nav>
 </header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu-inner" aria-label="Site sections">
+    <a class="menu-link" href="#what-you-get">What you get</a>
+    <a class="menu-link" href="#build">How it works</a>
+    <a class="menu-link" href="#pricing">Pricing</a>
+    <a class="menu-link" href="/website-cost/">Website cost</a>
+    <a class="menu-link" href="#faq">FAQ</a>
+    <a class="menu-link menu-link-ember" href="#contact">Free preview</a>
+  </nav>
+  <p class="menu-foot"><a href="tel:+13049553165">(304) 955-3165</a><a href="mailto:sales@mountainstate.digital">sales@mountainstate.digital</a></p>
+</div>
 
 <main id="main">
   <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap">
-      <p class="eyebrow">Web design in Huntington, WV</p>
-      <h1 id="hero-title">Websites that book jobs for Huntington service businesses.</h1>
-      <p class="lede">A custom website with online booking, tap to call and a text back for every missed call. Built for cleaners, detailers, barbers and other local trades. You see your site before you pay.</p>
+    <div class="hero-sky" aria-hidden="true">
+      <span class="hero-sun"></span>
+      <svg class="hero-ridges" viewBox="0 0 1440 420" preserveAspectRatio="none">
+        <path class="r1" fill="#2c5442" d="M0 230 L110 170 L210 205 L330 120 L470 190 L600 110 L740 180 L860 130 L1000 200 L1130 105 L1270 175 L1440 120 V420 H0 Z"/>
+        <path class="r2" fill="#1f4234" d="M0 290 L150 225 L300 275 L470 205 L640 280 L820 215 L990 270 L1160 220 L1310 265 L1440 225 V420 H0 Z"/>
+        <path class="r3" fill="#173327" d="M0 350 L210 290 L420 340 L660 285 L880 335 L1120 290 L1440 330 V420 H0 Z"/>
+      </svg>
+    </div>
+    <div class="hero-in">
+      <p class="label hero-eyebrow">Web design in Huntington, WV</p>
+      <h1 id="hero-title" class="hero-title">
+        <span class="mask"><span class="line">Websites that</span></span>
+        <span class="mask"><span class="line">book jobs</span></span>
+        <span class="hero-for">for Huntington service businesses.<svg class="swash" viewBox="0 0 600 40" preserveAspectRatio="none" aria-hidden="true"><path d="M4 26 C 120 8, 260 34, 380 18 S 560 10, 596 22" fill="none" stroke="#ff6a2b" stroke-width="7" stroke-linecap="round"/></svg></span>
+      </h1>
+      <p class="hero-lede">A custom website with online booking, tap to call and a text back for every missed call. Built for cleaners, detailers, barbers and other local trades. You see your site before you pay.</p>
       <div class="hero-actions">
-        <a class="btn" href="#contact">Get a free preview</a>
-        <a class="textlink" href="#pricing">See pricing</a>
+        <a class="btn btn-ember" href="#contact">Get a free preview</a>
+        <a class="btn btn-line" href="tel:+13049553165">Call (304) 955-3165</a>
       </div>
-      <p class="price-line"><strong>$997</strong> to build. <strong>$197</strong> a month. Month to month, no long contract.</p>
     </div>
-    <svg class="ridge" viewBox="0 0 1200 230" preserveAspectRatio="none" aria-hidden="true">
-      <path fill="#c3d0c6" d="M0 120 L120 70 L230 110 L360 30 L500 100 L640 45 L780 115 L900 55 L1040 120 L1200 40 V230 H0 Z"/>
-      <path fill="#6f8f7e" d="M0 170 L170 105 L330 160 L520 92 L700 165 L880 110 L1040 160 L1200 105 V230 H0 Z"/>
-      <path fill="#1f4234" d="M0 212 L220 160 L440 205 L690 150 L910 200 L1200 158 V230 H0 Z"/>
-    </svg>
+    <dl class="hero-bar">
+      <div><dt>Setup</dt><dd>$997</dd></div>
+      <div><dt>Monthly</dt><dd>$197</dd></div>
+      <div><dt>Contract</dt><dd>Month to month</dd></div>
+      <div class="hero-bar-wide"><dt>Before you pay</dt><dd>See your site free</dd></div>
+    </dl>
   </section>
 
-  <section class="band-dark problem on-dark" aria-labelledby="problem-title">
-    <div class="wrap problem-grid">
-      <div>
-        <h2 id="problem-title">You're on a job when the phone rings.</h2>
-        <p class="big" style="margin-top:1.25rem">Your hands are full, the call goes to voicemail, and that customer calls the next name on Google. Only about 15 percent of missed callers leave a voicemail.</p>
+  <div class="panel">
+    <section class="statement" aria-labelledby="problem-title">
+      <div class="statement-in">
+        <h2 id="problem-title" class="label label-ink">You're on a job when the phone rings.</h2>
+        <p class="fill-text" id="fill-text">Your hands are full, the call goes to voicemail, and that customer calls <em>the next name on Google.</em> Only about <em>15 percent</em> of missed callers leave a voicemail.</p>
         <p class="source">Source: Quo missed call study, 2026, 18 million business calls.</p>
-        <p class="big">With missed call text back, every missed caller gets a text from your business within a minute, with a link to book.</p>
+        <div class="statement-row">
+          <p class="statement-fix">With missed call text back, every missed caller gets a text from your business within a minute, with a link to book.</p>
+          <div class="sms" role="img" aria-label="Example text message: Hey, it's Ridgeline Auto Detail. Sorry we missed your call! Tap here to book a time, or reply with what you need and we'll call you back.">
+            <p class="sms-who">Example text, sent 40 seconds after a missed call</p>
+            <p class="sms-bubble">Hey, it's Ridgeline Auto Detail. Sorry we missed your call! Tap here to book a time, or reply with what you need and we'll call you back.</p>
+            <p class="sms-meta">Ridgeline is a made up business for this example.</p>
+          </div>
+        </div>
       </div>
-      <div class="sms" role="img" aria-label="Example text message: Hey, it's Ridgeline Auto Detail. Sorry we missed your call! Tap here to book a time, or reply with what you need and we'll call you back.">
-        <p class="who">Example text, sent 40 seconds after a missed call</p>
-        <p class="bubble">Hey, it's Ridgeline Auto Detail. Sorry we missed your call! Tap here to book a time, or reply with what you need and we'll call you back.</p>
-        <p class="meta">Ridgeline is a made up business for this example.</p>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="section" id="what-you-get" aria-labelledby="get-title">
-    <div class="wrap">
-      <div class="section-head measure">
-        <h2 id="get-title">Four things that turn a search into a booked job.</h2>
-        <p>No social posts, no ads, no monthly busywork. Just the parts that make your phone ring and your calendar fill.</p>
+    <section class="pile" id="pile" aria-label="From a search to a booked job">
+      <div class="pile-stage">
+        <p class="pile-words" aria-hidden="true"><span>Search.</span><span>Tap.</span><span class="ember">Booked.</span></p>
+        <div class="pile-cards" aria-hidden="true">
+          <div class="card card-site">
+            <p class="card-tag">Your site</p>
+            <p class="card-biz">Ridgeline Auto Detail</p>
+            <p class="card-head">Mobile detailing in Huntington and Barboursville</p>
+            <span class="card-btn">Call (304) 555 0142</span>
+            <span class="card-btn card-btn-alt">Book a detail</span>
+          </div>
+          <div class="card card-cal">
+            <p class="card-tag">Booking</p>
+            <p class="card-head">Pick a time, Thursday</p>
+            <span class="slot">9:00 AM</span><span class="slot slot-on">10:30 AM</span><span class="slot">1:00 PM</span><span class="slot">3:30 PM</span>
+          </div>
+          <div class="card card-text">
+            <p class="card-tag">Missed call text back</p>
+            <p class="card-bubble">Sorry we missed your call! Tap here to book a time.</p>
+            <p class="card-small">Sent 40 seconds after the call</p>
+          </div>
+          <div class="card card-booked">
+            <p class="card-tag">On your calendar</p>
+            <p class="card-big">Thu 10:30</p>
+            <p class="card-head">Full interior detail, Kenova</p>
+          </div>
+        </div>
+        <p class="pile-cap">Example screens. Ridgeline is a made up business.</p>
       </div>
-      <div class="features">
-        <div class="feature">
-          <h3>A site built for your business</h3>
-          <p>Your services, your towns, your photos and your prices. Each main service gets its own page, so Google can match you to searches like "deep cleaning Huntington WV".</p>
-        </div>
-        <div class="feature">
-          <h3>Booking right on the site</h3>
-          <p>Customers pick a service, a day and a time from their phone. The booking lands on your calendar with a confirmation and reminders.</p>
-        </div>
-        <div class="feature">
-          <h3>Tap to call on every page</h3>
-          <p>Your number sits at the top of every page, and phones get a call button that stays in reach. One tap and they're talking to you.</p>
-        </div>
-        <div class="feature">
-          <h3>Missed call text back</h3>
-          <p>Miss a call and the caller gets a text from your business number within a minute, with your booking link. Texting starts once the phone carriers approve your business.</p>
-        </div>
-      </div>
-      <p class="own-line measure">You own your domain, your content and your photos. If you ever leave, they go with you.</p>
-    </div>
-  </section>
+    </section>
 
-  <section class="section" id="pricing" aria-labelledby="pricing-title">
-    <div class="wrap">
-      <div class="section-head measure">
-        <h2 id="pricing-title">One package. Prices on the page.</h2>
-        <p>Compare the monthly to what one extra job is worth to you.</p>
-      </div>
-      <div class="pricing-grid">
-        <div class="price-block on-dark">
-          <div class="price-row"><div class="what">Setup<span>Design, build and launch</span></div><div class="amt">$997</div></div>
-          <div class="price-row"><div class="what">Monthly<span>Keeps everything running</span></div><div class="amt">$197</div></div>
-          <div class="price-row"><div class="what">Changes after launch<span>New photos, prices, hours, a paragraph</span></div><div class="amt">$75</div></div>
-          <p class="price-note">Month to month, no long contract. Card on file, billed automatically.</p>
-          <p class="price-note">First year: $3,361. Every year after: $2,364. <a href="/website-cost/">Compare that to a website builder</a>.</p>
-        </div>
-        <div class="lists">
-          <h3>Setup includes</h3>
-          <ul>
-            <li>Custom design and copy for your business</li>
-            <li>A page for each main service</li>
-            <li>Your own domain connected</li>
-            <li>Online booking and tap to call</li>
-            <li>Missed call text back set up (<a href="/missed-call-text-back/">how it works</a>)</li>
-            <li>One round of changes before launch</li>
-          </ul>
-          <h3>The monthly covers</h3>
-          <ul>
-            <li>Hosting and your domain renewal</li>
-            <li>The booking calendar and missed call text back</li>
-            <li>Fixing the site if it ever goes down</li>
-          </ul>
-          <h3>Not included</h3>
-          <ul>
-            <li>Social media posts, blogs and ads</li>
-            <li>Managing your Google Business Profile</li>
-            <li>Guaranteed Google rankings (nobody can honestly promise those)</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section demo" aria-labelledby="how-title">
-    <div class="wrap">
-      <div class="section-head measure">
-        <h2 id="how-title">How it works</h2>
-      </div>
-      <ol class="steps">
-        <li><span class="n" aria-hidden="true">1</span><div><h3>Ask for a free preview</h3><p>Send your business name and town. No payment, no card.</p></div></li>
-        <li><span class="n" aria-hidden="true">2</span><div><h3>See your concept</h3><p>We build a concept homepage from what's already public about your business and send you the link.</p></div></li>
-        <li><span class="n" aria-hidden="true">3</span><div><h3>Say yes and fill one form</h3><p>Pay the $997 setup and tell us your services, prices, towns and hours. Your site is live about 7 days after we have your info.</p></div></li>
-        <li><span class="n" aria-hidden="true">4</span><div><h3>Start taking bookings</h3><p>Your site goes live on your own domain with booking and tap to call. Text back turns on once the carriers approve your business.</p></div></li>
+    <section class="get" id="what-you-get" aria-labelledby="get-title">
+      <h2 id="get-title" class="mosaic">
+        <span class="mline"><span class="w">Four things</span> <span class="mpill mpill-a" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#0f2219" d="M3 20 L10 7 L14 13 L17 9 L22 20 Z"/></svg></span> <span class="w">that turn</span></span>
+        <span class="mline mline-ember"><span class="w">a search</span> <span class="mpill mpill-b" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6" fill="none" stroke="#fbf7ee" stroke-width="2.6"/><path d="M15 15 L21 21" stroke="#fbf7ee" stroke-width="2.6" stroke-linecap="round"/></svg></span> <span class="w">into a</span></span>
+        <span class="mline"><span class="mpill mpill-c" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="#0f2219" stroke-width="2.4"/><path d="M3 10 H21 M8 3 V7 M16 3 V7" stroke="#0f2219" stroke-width="2.4"/></svg></span> <span class="w">booked job.</span></span>
+      </h2>
+      <p class="get-sub">No social posts, no ads, no monthly busywork. Just the parts that make your phone ring and your calendar fill.</p>
+      <ol class="features">
+        <li class="feature"><span class="feature-n" aria-hidden="true">01</span><h3>A site built for your business</h3><p>Your services, your towns, your photos and your prices. Each main service gets its own page, so Google can match you to searches like "deep cleaning Huntington WV".</p></li>
+        <li class="feature"><span class="feature-n" aria-hidden="true">02</span><h3>Booking right on the site</h3><p>Customers pick a service, a day and a time from their phone. The booking lands on your calendar with a confirmation and reminders.</p></li>
+        <li class="feature"><span class="feature-n" aria-hidden="true">03</span><h3>Tap to call on every page</h3><p>Your number sits at the top of every page, and phones get a call button that stays in reach. One tap and they're talking to you.</p></li>
+        <li class="feature"><span class="feature-n" aria-hidden="true">04</span><h3>Missed call text back</h3><p>Miss a call and the caller gets a text from your business number within a minute, with your booking link. Texting starts once the phone carriers approve your business.</p></li>
       </ol>
+      <p class="own-line">You own your domain, your content and your photos. If you ever leave, they go with you.</p>
+    </section>
+  </div>
+
+  <section class="build" id="build" aria-labelledby="how-title">
+    <div class="build-field" id="build-field">
+      <div class="build-head">
+        <h2 id="how-title" class="big-title">How it works</h2>
+        <p class="build-note">Live about 7 days after we have your info<svg class="swash swash-ink" viewBox="0 0 600 40" preserveAspectRatio="none" aria-hidden="true"><path d="M4 26 C 120 8, 260 34, 380 18 S 560 10, 596 22" fill="none" stroke="#0f2219" stroke-width="6" stroke-linecap="round"/></svg></p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="The build">
+        <button class="tab" role="tab" id="tab-steps" aria-controls="panel-steps" aria-selected="true" type="button">The four steps</button>
+        <button class="tab" role="tab" id="tab-setup" aria-controls="panel-setup" aria-selected="false" tabindex="-1" type="button">What's included</button>
+        <button class="tab" role="tab" id="tab-not" aria-controls="panel-not" aria-selected="false" tabindex="-1" type="button">Not included</button>
+        <span class="tab-line" id="tab-line" aria-hidden="true"></span>
+      </div>
+
+      <div class="tpanel" role="tabpanel" id="panel-steps" aria-labelledby="tab-steps">
+        <ol class="rows">
+          <li class="row"><span class="row-n">1</span><div class="row-main"><h3>Ask for a free preview</h3><p>Send your business name and town. No payment, no card.</p></div><span class="row-cost">$0</span><a class="row-pill" href="#contact">Ask now</a></li>
+          <li class="row"><span class="row-n">2</span><div class="row-main"><h3>See your concept</h3><p>We build a concept homepage from what's already public about your business and send you the link.</p></div><span class="row-cost">$0</span><span class="row-pill row-pill-quiet">You look</span></li>
+          <li class="row"><span class="row-n">3</span><div class="row-main"><h3>Say yes and fill one form</h3><p>Pay the $997 setup and tell us your services, prices, towns and hours. Your site is live about 7 days after we have your info.</p></div><span class="row-cost">$997</span><span class="row-pill row-pill-quiet">7 days</span></li>
+          <li class="row"><span class="row-n">4</span><div class="row-main"><h3>Start taking bookings</h3><p>Your site goes live on your own domain with booking and tap to call. Text back turns on once the carriers approve your business.</p></div><span class="row-cost">$197 a month</span><span class="row-pill row-pill-quiet">Live</span></li>
+        </ol>
+      </div>
+
+      <div class="tpanel" role="tabpanel" id="panel-setup" aria-labelledby="tab-setup">
+        <ul class="rows rows-list">
+          <li class="row"><span class="row-tag">Setup</span><p class="row-text">Custom design and copy for your business</p></li>
+          <li class="row"><span class="row-tag">Setup</span><p class="row-text">A page for each main service</p></li>
+          <li class="row"><span class="row-tag">Setup</span><p class="row-text">Your own domain connected</p></li>
+          <li class="row"><span class="row-tag">Setup</span><p class="row-text">Online booking and tap to call</p></li>
+          <li class="row"><span class="row-tag">Setup</span><p class="row-text">Missed call text back set up (<a href="/missed-call-text-back/">how it works</a>)</p></li>
+          <li class="row"><span class="row-tag">Setup</span><p class="row-text">One round of changes before launch</p></li>
+          <li class="row"><span class="row-tag row-tag-ink">Monthly</span><p class="row-text">Hosting and your domain renewal</p></li>
+          <li class="row"><span class="row-tag row-tag-ink">Monthly</span><p class="row-text">The booking calendar and missed call text back</p></li>
+          <li class="row"><span class="row-tag row-tag-ink">Monthly</span><p class="row-text">Fixing the site if it ever goes down</p></li>
+        </ul>
+      </div>
+
+      <div class="tpanel" role="tabpanel" id="panel-not" aria-labelledby="tab-not">
+        <ul class="rows rows-list">
+          <li class="row"><span class="row-tag row-tag-line">No</span><p class="row-text">Social media posts, blogs and ads</p></li>
+          <li class="row"><span class="row-tag row-tag-line">No</span><p class="row-text">Managing your Google Business Profile</p></li>
+          <li class="row"><span class="row-tag row-tag-line">No</span><p class="row-text">Guaranteed Google rankings (nobody can honestly promise those)</p></li>
+        </ul>
+      </div>
+      <svg class="seam" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path fill="#0f2219" d="M0 120 V70 L120 40 L240 75 L380 20 L520 80 L660 35 L800 85 L940 30 L1080 78 L1220 25 L1340 60 L1440 30 V120 Z"/></svg>
     </div>
   </section>
 
-  <section class="section-tight" aria-labelledby="who-title">
-    <div class="wrap who-grid">
-      <div>
-        <h2 id="who-title">Made for local trades.</h2>
-        <ul class="trade-links">
+  <section class="pricing" id="pricing" aria-labelledby="pricing-title">
+    <div class="pricing-in">
+      <h2 id="pricing-title" class="big-title big-title-paper">One package. <span class="ember-t">Prices on the page.</span></h2>
+      <p class="pricing-sub">Compare the monthly to what one extra job is worth to you.</p>
+      <div class="board">
+        <div class="board-cell"><p class="board-amt">$997</p><p class="board-what">Setup</p><p class="board-detail">Design, build and launch</p></div>
+        <div class="board-cell"><p class="board-amt board-amt-ember">$197</p><p class="board-what">Monthly</p><p class="board-detail">Keeps everything running</p></div>
+        <div class="board-cell"><p class="board-amt">$75</p><p class="board-what">Changes after launch</p><p class="board-detail">New photos, prices, hours, a paragraph</p></div>
+      </div>
+      <div class="pricing-notes">
+        <p>Month to month, no long contract. Card on file, billed automatically.</p>
+        <p>First year: $3,361. Every year after: $2,364. <a href="/website-cost/">Compare that to a website builder</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="trades" aria-labelledby="who-title">
+    <svg class="seam seam-top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path fill="#0f2219" d="M0 0 V50 L140 90 L300 40 L460 95 L600 50 L760 100 L900 45 L1060 92 L1200 40 L1340 80 L1440 55 V0 Z"/></svg>
+    <div class="trades-in">
+      <div class="trades-main">
+        <h2 id="who-title" class="big-title">Made for local trades.</h2>
+        <ul class="trade-list">
           <li><a href="/cleaning-business-websites/">Websites for cleaning businesses</a></li>
           <li><a href="/auto-detailing-websites/">Websites for auto detailers</a></li>
           <li><a href="/barber-salon-websites/">Websites for barbershops and salons</a></li>
         </ul>
         <p class="small-note">We also build for pressure washing, junk removal, lawn care, tattoo shops and other local service businesses.</p>
       </div>
-      <div class="measure">
-        <h3 style="margin-bottom:0.6rem">Who you'll work with</h3>
+      <aside class="trades-aside">
+        <h3>Who you'll work with</h3>
         <p>Mountain State Digital is a small web design studio in Huntington, West Virginia. You get one point of contact who knows your business, not a call center or an overseas team.</p>
-        <h3 style="margin:1.5rem 0 0.6rem">Where we build</h3>
-        <p>Huntington, Barboursville, Milton, Kenova, Ceredo, Ashland, Ironton, Proctorville and the rest of the Tri-State.</p>
-      </div>
+        <h3>Where we build</h3>
+        <ul class="towns">
+          <li>Huntington</li><li>Barboursville</li><li>Milton</li><li>Kenova</li><li>Ceredo</li><li>Ashland</li><li>Ironton</li><li>Proctorville</li>
+        </ul>
+        <p class="small-note">And the rest of the Tri-State.</p>
+      </aside>
     </div>
   </section>
 
-  <section class="section faq" id="faq" aria-labelledby="faq-title">
-    <div class="wrap">
-      <div class="section-head measure">
-        <h2 id="faq-title">Questions owners ask</h2>
-      </div>
-      <div class="measure" style="max-width:46rem">
+  <section class="faq" id="faq" aria-labelledby="faq-title">
+    <div class="faq-in">
+      <h2 id="faq-title" class="big-title">Questions owners ask</h2>
+      <div class="faq-list">
         <details>
           <summary>Where are you based, and which towns do you serve?</summary>
           <p>Mountain State Digital is a web design studio in Huntington, West Virginia. We build for businesses in Huntington, Barboursville, Milton, Kenova, Ashland, Ironton, Proctorville and the rest of the Tri-State.</p>
@@ -363,14 +425,15 @@
     </div>
   </section>
 
-  <section class="band-dark contact on-dark" id="contact" aria-labelledby="contact-title">
-    <div class="wrap contact-grid">
-      <div>
-        <h2 id="contact-title">Get a free preview of your new site.</h2>
-        <p style="margin-top:1.25rem">Tell us your business and town. We'll build a concept and send you the link. If you don't like it, you owe nothing.</p>
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <svg class="seam seam-top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path fill="#fbf7ee" d="M0 0 V60 L130 95 L280 45 L430 100 L590 55 L740 98 L880 40 L1040 90 L1190 50 L1330 92 L1440 60 V0 Z"/></svg>
+    <div class="contact-in">
+      <div class="contact-copy">
+        <h2 id="contact-title" class="big-title big-title-paper">Get a free preview <span class="ember-t">of your new site.</span></h2>
+        <p>Tell us your business and town. We'll build a concept and send you the link. If you don't like it, you owe nothing.</p>
         <p>Rather call or email?</p>
-        <p class="email-big"><a href="tel:+13049553165">(304) 955-3165</a></p>
-        <p class="email-big"><a href="mailto:sales@mountainstate.digital">sales@mountainstate.digital</a></p>
+        <p class="contact-big"><a href="tel:+13049553165">(304) 955-3165</a></p>
+        <p class="contact-big"><a href="mailto:sales@mountainstate.digital">sales@mountainstate.digital</a></p>
       </div>
       <form class="form" id="preview-form" action="/api/lead" method="post" novalidate>
         <p class="form-error" id="form-error" role="alert"></p>
@@ -406,44 +469,50 @@
           <label for="f-website">Leave this empty</label>
           <input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off">
         </div>
-        <button class="btn" type="submit">Send my request</button>
+        <button class="btn btn-ember" type="submit">Send my request</button>
         <p class="form-note">We reply by email within one business day, usually sooner.</p>
       </form>
     </div>
   </section>
 </main>
 
-<footer class="site-footer">
-  <div class="wrap foot-grid">
-    <div>
+<footer class="foot">
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"><span>Built in Huntington</span><b></b><span>Booked by phone</span><b></b><span>Month to month</span><b></b><span>Built in Huntington</span><b></b><span>Booked by phone</span><b></b><span>Month to month</span><b></b><span>Built in Huntington</span><b></b><span>Booked by phone</span><b></b><span>Month to month</span><b></b></div></div>
+  <div class="foot-in">
+    <div class="foot-nap">
       <p class="foot-brand">Mountain State Digital</p>
-      <p style="margin:0">Web design for local service businesses. Huntington, West Virginia.</p>
-      <p style="margin:0"><a href="tel:+13049553165">(304) 955-3165</a></p>
-      <p style="margin:0"><a href="mailto:sales@mountainstate.digital">sales@mountainstate.digital</a></p>
+      <p>Web design for local service businesses. Huntington, West Virginia.</p>
+      <p><a href="tel:+13049553165">(304) 955-3165</a></p>
+      <p><a href="mailto:sales@mountainstate.digital">sales@mountainstate.digital</a></p>
     </div>
-    <div class="foot-cols">
-      <div>
-        <p class="foot-head">Websites for</p>
-        <ul class="foot-list">
-          <li><a href="/cleaning-business-websites/">Cleaning businesses</a></li>
-          <li><a href="/auto-detailing-websites/">Auto detailers</a></li>
-          <li><a href="/barber-salon-websites/">Barbershops and salons</a></li>
-        </ul>
-      </div>
-      <div>
-        <p class="foot-head">More</p>
-        <ul class="foot-list">
-          <li><a href="/website-cost/">Website cost</a></li>
-          <li><a href="/missed-call-text-back/">Missed call text back</a></li>
-          <li><a href="/privacy/">Privacy policy</a></li>
-          <li><a href="/sms-terms/">SMS terms</a></li>
-        </ul>
-      </div>
+    <div class="foot-col">
+      <p class="foot-head">Websites for</p>
+      <ul>
+        <li><a href="/cleaning-business-websites/">Cleaning businesses</a></li>
+        <li><a href="/auto-detailing-websites/">Auto detailers</a></li>
+        <li><a href="/barber-salon-websites/">Barbershops and salons</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">More</p>
+      <ul>
+        <li><a href="/website-cost/">Website cost</a></li>
+        <li><a href="/missed-call-text-back/">Missed call text back</a></li>
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/sms-terms/">SMS terms</a></li>
+      </ul>
     </div>
   </div>
-  <div class="wrap"><p class="fine">&copy; 2026 Mountain State Digital. Serving Huntington, Barboursville, Ashland, Ironton and the Tri-State.</p></div>
+  <p class="foot-giant" aria-hidden="true"><span>Mountain</span><span>State</span></p>
+  <p class="foot-fine">&copy; 2026 Mountain State Digital. Serving Huntington, Barboursville, Ashland, Ironton and the Tri-State.</p>
 </footer>
 
+<div class="mbar" id="mbar">
+  <a class="mbar-call" href="tel:+13049553165">Call (304) 955-3165</a>
+  <a class="mbar-cta" href="#contact">Free preview</a>
+</div>
+
+<script src="/home.js" defer></script>
 <script src="/form.js" defer></script>
 </body>
 </html>
