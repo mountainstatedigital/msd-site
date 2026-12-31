@@ -522,7 +522,7 @@ em .wd.on,.wd.em.on{color: #b4440f}
 .pole{height: 26px;background: repeating-linear-gradient(-45deg,#b4440f 0 22px,#fbf7ee 22px 44px,#0f2219 44px 66px,#fbf7ee 66px 88px);background-size: 125px 26px;animation: pole 3s linear infinite}
 @keyframes pole{from{background-position: 0 0} to{background-position: 125px 0}}
 .menu-board{background: #0f2219;color: #fbf7ee;border-radius: 22px;padding: 28px;border: 10px solid #5b3a24;box-shadow: 0 30px 60px -30px rgba(15,34,25,0.55)}
-.menu-board h2{font-family: "Big Shoulders Display",Impact,sans-serif;font-weight: 900;text-transform: uppercase;font-size: 2rem;line-height: 1;color: #f3c79a;text-align: center;margin-bottom: 18px}
+.menu-board .mb-title{font-family: "Big Shoulders Display",Impact,sans-serif;font-weight: 900;text-transform: uppercase;font-size: 2rem;line-height: 1;color: #f3c79a;text-align: center;margin-bottom: 18px}
 .menu-board dl{margin: 0}
 .menu-board div{display: flex;align-items: baseline;gap: 10px;padding: 10px 0}
 .menu-board dt{font-weight: 800;font-size: 1.15rem}
