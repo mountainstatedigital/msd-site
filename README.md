@@ -28,10 +28,12 @@ Owner's personal name is kept off every page on purpose. Legal pages say "a sole
 Rollback snapshot of the site before this rebuild: branch backup/pre-rebuild-2026-12-16.
 
 ## Homepage redesign preview (Dec 31, 2026, branch redesign/uberdesigner-2026-12-31)
-Not live. Preview only until Nic approves. Only index.html changed look; other pages still use styles.css.
+Not live. Preview only until Nic approves. Every page has the new look, each with its own layout.
 - Built from uberdesigner free templates: Deep End (structure and motion: rail, giant condensed caps, word fill, card pile, word mosaic, timetable rows, hover lists, marquee) and DJ Zak (dark with hot orange, rolling menu letters, giant words across the foot). Mask Reveal timing from uberdesigner's text animation tool, done in plain CSS.
-- Files: index.html, home.css, home.js (no libraries). form.js and /api/lead unchanged.
+- Files: site.css and site.js are shared by every page (no libraries). form.js and /api/lead unchanged. styles.css is the old look, kept until launch.
 - Fonts: Big Shoulders Display 900 and Schibsted Grotesk (variable), OFL, self-hosted in /fonts.
 - Colors: paper #fbf7ee, chalk #f1ece0, ink #0f2219, forest #1f4234, deep #173327, ember #ff6a2b, ember text on paper #b4440f, sand #f3c79a.
 - Signature: the climb. The left rail counts elevation from Huntington (564 ft) to Spruce Knob (4,863 ft) as you scroll; ridge seams between sections.
 - On *.pages.dev the page shows a "Preview only" note and adds noindex.
+- Inner pages (Dec 31): website cost (first year bar chart, table that turns into cards on phones, job value calculator, receipt), missed call text back (animated phone thread, timeline, 15 of 100 dot grid), cleaning (page plan card, service area card), detailing (package grid by vehicle size, search chips), barbers (service menu board, barber pole band, walk in signs), privacy and SMS terms (sticky contents list, text unchanged), 404 (ridges and sun).
+- Header, menu, rail, footer and mobile bar are copied into every page from index.html. Change index.html first, then copy them to the other pages.
