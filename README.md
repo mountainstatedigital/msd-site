@@ -27,8 +27,8 @@ Home, /website-cost/, /missed-call-text-back/, /cleaning-business-websites/, /au
 Owner's personal name is kept off every page on purpose. Legal pages say "a sole proprietorship based in Huntington, West Virginia".
 Rollback snapshot of the site before this rebuild: branch backup/pre-rebuild-2026-12-16.
 
-## Homepage redesign preview (Dec 31, 2026, branch redesign/uberdesigner-2026-12-31)
-Not live. Preview only until Nic approves. Every page has the new look, each with its own layout.
+## Site redesign (live Jan 1, 2027, built on branch redesign/uberdesigner-2026-12-31)
+Live since Jan 1, 2027 on Nic's yes. Every page has the new look, each with its own layout. Rollback: branch backup/pre-redesign-2027-01-01 (commit d2b2f35), or Cloudflare Pages production deployment 1021baad.
 - Built from uberdesigner free templates: Deep End (structure and motion: rail, giant condensed caps, word fill, card pile, word mosaic, timetable rows, hover lists, marquee) and DJ Zak (dark with hot orange, rolling menu letters, giant words across the foot). Mask Reveal timing from uberdesigner's text animation tool, done in plain CSS.
 - Files: site.css and site.js are shared by every page (no libraries). form.js and /api/lead unchanged. styles.css is the old look, kept until launch.
 - Fonts: Big Shoulders Display 900 and Schibsted Grotesk (variable), OFL, self-hosted in /fonts.
