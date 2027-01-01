@@ -3,7 +3,7 @@
 > Web design agency in Huntington, West Virginia. We build custom websites for local service businesses in Huntington and the Tri-State (West Virginia, Kentucky, Ohio), with online booking, tap to call and missed call text back. Prices are public: $997 setup, then $197 a month, and $75 per change after launch.
 
 - Based in: Huntington, West Virginia (service area business, no walk-in office)
-- Serves: Huntington, Barboursville, Milton, Kenova, Cabell County and Wayne County in WV; Ashland, KY; Ironton and Proctorville, OH
+- Serves: Huntington, Barboursville, Milton, Kenova, Cabell County and Wayne County in WV; Ashland, KY; Ironton and Proctorville, OH; plus service businesses anywhere in West Virginia, Kentucky, Ohio and Virginia (projects run by phone, email and a preview link)
 - Builds for: house cleaners, auto detailers, barbershops and salons, pressure washers, tattoo shops and other local trades
 - Included monthly: hosting, domain, booking calendar, missed call text back, fixing outages
 - Not offered: social media posts, ads, ranking guarantees
@@ -18,3 +18,5 @@
 - [Cleaning business websites](https://mountainstate.digital/cleaning-business-websites/)
 - [Auto detailing websites](https://mountainstate.digital/auto-detailing-websites/)
 - [Barbershop and salon websites](https://mountainstate.digital/barber-salon-websites/)
+- [West Virginia web design](https://mountainstate.digital/west-virginia-web-design/): how projects work anywhere in the state
+- [Where we work](https://mountainstate.digital/service-area/): the Tri-State, Kentucky, Ohio and Virginia
