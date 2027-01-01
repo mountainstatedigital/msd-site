@@ -37,3 +37,6 @@ Live since Jan 1, 2027 on Nic's yes. Every page has the new look, each with its 
 - On *.pages.dev the page shows a "Preview only" note and adds noindex.
 - Inner pages (Dec 31): website cost (first year bar chart, table that turns into cards on phones, job value calculator, receipt), missed call text back (animated phone thread, timeline, 15 of 100 dot grid), cleaning (page plan card, service area card), detailing (package grid by vehicle size, search chips), barbers (service menu board, barber pole band, walk in signs), privacy and SMS terms (sticky contents list, text unchanged), 404 (ridges and sun).
 - Header, menu, rail, footer and mobile bar are copied into every page from index.html. Change index.html first, then copy them to the other pages.
+
+## Jan 1, 2027: FAQ fit and SEO pass
+FAQ title on the homepage sized to its column on desktop. Title, meta, H1 keyword line, schema (address locality, alternateName) and footer wording say "web design agency". Search Console Domain property on ops@, sitemap submitted. Rollback: branch backup/pre-faq-seo-2027-01-01 (commit 520e2a4).
