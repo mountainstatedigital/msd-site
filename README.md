@@ -40,3 +40,4 @@ Live since Jan 1, 2027 on Nic's yes. Every page has the new look, each with its 
 
 ## Jan 1, 2027: FAQ fit and SEO pass
 FAQ title on the homepage sized to its column on desktop. Title, meta, H1 keyword line, schema (address locality, alternateName) and footer wording say "web design agency". Search Console Domain property on ops@, sitemap submitted. Rollback: branch backup/pre-faq-seo-2027-01-01 (commit 520e2a4).
+New pages Jan 1, 2027: /west-virginia-web-design/ and /service-area/ (Nic takes clients in WV, KY, OH, VA and beyond). Rollback: branch backup/pre-areas-2027-01-01.
